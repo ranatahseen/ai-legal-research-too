@@ -174,9 +174,3 @@ Then open **http://localhost:8000** in a browser.
 ├── ui.html            # Browser UI served by server.py
 └── requirements.txt
 ```
-
-## Notes & limitations
-
-- The reranker and memo-writer are only as good as the local model backing Ollama — results will vary noticeably depending on which model you point it at.
-- This tool is built and tuned for **plaintiff-side** analysis of Ontario PI cases specifically; it will flag when a query looks like a defense-side question, but results skew toward plaintiff framing regardless.
-- The case dataset is a snapshot of publicly available Ontario decisions (CanLII and court sources) — it is not exhaustive and is not updated automatically.
